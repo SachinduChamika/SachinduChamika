@@ -36,11 +36,11 @@ class SachinduChamika:
 
 ## `001` // Currently Working On
 
-- **Deploying:** `masterofict.lk`
-- **Building:** Unipath & Instagram Toolbox
+- **Deploying:** Master of ICT - LMS (`masterofict.lk`)
+- **Building:** Unipath (`moict-degrees.vercel.app`) & Instagram Toolbox
 - **Upgrading:** Aronium POS
 - **Planning & Design:** Princess Nara online clothing store
-- **Next Up:** GSoC 2027 & 4 upcoming web builds
+- **Next Up:** GSoC 2027, 4 upcoming web builds & a startup dev role
 
 ---
 
