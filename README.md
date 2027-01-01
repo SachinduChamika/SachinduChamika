@@ -29,7 +29,7 @@ class SachinduChamika:
         self.quote = "What we know is a drop, what we don't know is an ocean."
         self.education = "BSc (Hons) in Information Technology & Management (B26) · University of Moratuwa"
         self.location = "Panadura, Sri Lanka (UTC+5:30)"
-        self.evolution = "2022: First HTML page -> 2027: Full-stack apps, automation & live platforms"
+        self.evolution = "2022: First Python program -> 2027: Full-stack apps, automation & live platforms"
 
     def status(self):
         return "Turning caffeine into commits and fixing bugs I created."
