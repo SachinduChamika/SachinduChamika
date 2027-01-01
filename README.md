@@ -30,7 +30,7 @@ class SachinduChamika:
         return "Building live platforms, tinkering with systems & aiming for GSoC 2027"
 ```
 
-## `001` // About Me
+## `001` // Focus & Current Build
 
 ```python
 class CurrentBuild:
@@ -69,18 +69,8 @@ class TechStack:
         ]
         self.tools = ["Git", "GitHub", "VS Code"]
 ```
-## `100` // Contact
 
-```python
-class ContactLinks:
-    def __init__(self):
-        self.linkedin = "https://www.linkedin.com/in/sachindu-chamika-8682a8256/"
-        self.telegram = "https://t.me/SachinduChamika"
-        self.instagram = "https://www.instagram.com/t.sachindu.chamika/"
-        self.repositories = "https://github.com/SachinduChamika?tab=repositories"
-```
-
-## `101` // Telemetry
+## `011` // Telemetry
 
 ```python
 class Telemetry:
@@ -96,7 +86,7 @@ class Telemetry:
         self.activity_graph_url = "https://github-readme-activity-graph.vercel.app/graph?username=SachinduChamika"
 ```
 
-## `110` // Contribution Grid
+## `100` // Contributions Grid
 
 ```python
 class ContributionGrid:
@@ -106,5 +96,14 @@ class ContributionGrid:
         self.light_svg = "https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake.svg"
         self.dark_svg = "https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake-dark.svg"
 ```
-```
 
+## `101` // Contact
+
+```python
+class ContactLinks:
+    def __init__(self):
+        self.linkedin = "https://www.linkedin.com/in/sachindu-chamika-8682a8256/"
+        self.telegram = "https://t.me/SachinduChamika"
+        self.instagram = "https://www.instagram.com/t.sachindu.chamika/"
+        self.repositories = "https://github.com/SachinduChamika?tab=repositories"
+```
