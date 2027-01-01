@@ -32,43 +32,73 @@ class SachinduChamika:
 
 ## `001` // Focus & Current Build
 
-```python
-class CurrentBuild:
-    def __init__(self):
-        self.frontend = ["Next.js", "React", "Tailwind CSS"]
-        self.backend = ["Node.js", "PHP", "WordPress internals", "MariaDB / SQL"]
-        self.automation = [
-            "Dependency-free Python scripts",
-            "Browser DevTools JSON/XLSX exporters",
-            "Multi-host deployments (Vercel, Railway, Deno Deploy, Hostinger, PythonAnywhere)",
-        ]
-        self.operations = [
-            "Custom .lk DNS & Wordfence hardening",
-            "Enrollment & access table maintenance",
-        ]
+- **Frontend:** Next.js, React, Tailwind CSS
+- **Backend & Data:** Node.js, PHP, WordPress internals, MariaDB / SQL
+- **Automation:** Dependency-free Python scripts, browser DevTools JSON/XLSX exporters
+- **Deployments & Ops:** Vercel, Railway, Deno Deploy, Hostinger, PythonAnywhere, custom `.lk` DNS, Wordfence hardening, enrollment/access tables
+- **Exploring:** GSoC 2027 tracks, scalable API design, systems architecture
 
-    def exploring(self):
-        return "GSoC 2027 tracks, scalable API design & systems architecture"
-```
+---
 
 ## `010` // Tech Stack
 
-```python
-class TechStack:
-    def __init__(self):
-        self.languages = ["JavaScript", "PHP", "Python", "SQL", "HTML5", "CSS3"]
-        self.frontend = ["React", "Next.js", "Tailwind CSS", "Bootstrap"]
-        self.backend_and_cms = ["Node.js", "WordPress", "JSON", "XML"]
-        self.databases = ["MariaDB"]
-        self.cloud_and_hosting = [
-            "Vercel",
-            "Railway",
-            "Deno Deploy",
-            "Hostinger",
-            "PythonAnywhere",
-        ]
-        self.tools = ["Git", "GitHub", "VS Code"]
-```
+<table align="center">
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/JavaScript-15141b?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/PHP-15141b?style=for-the-badge&logo=php&logoColor=A277FF" alt="PHP" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Python-15141b?style=for-the-badge&logo=python&logoColor=61FFCA" alt="Python" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/SQL-15141b?style=for-the-badge&logo=mariadb&logoColor=61FFCA" alt="SQL" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/HTML5-15141b?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/CSS3-15141b?style=for-the-badge&logo=css3&logoColor=61DAFB" alt="CSS3" hspace="3" vspace="3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-15141b?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Next.js-15141b?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-15141b?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Bootstrap-15141b?style=for-the-badge&logo=bootstrap&logoColor=A277FF" alt="Bootstrap" hspace="3" vspace="3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; CMS</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-15141b?style=for-the-badge&logo=nodedotjs&logoColor=6DA55F" alt="Node.js" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/WordPress-15141b?style=for-the-badge&logo=wordpress&logoColor=A277FF" alt="WordPress" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/JSON-15141b?style=for-the-badge&logo=json&logoColor=61FFCA" alt="JSON" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/XML-15141b?style=for-the-badge&logo=xml&logoColor=FF6600" alt="XML" hspace="3" vspace="3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/MariaDB-15141b?style=for-the-badge&logo=mariadb&logoColor=61FFCA" alt="MariaDB" hspace="3" vspace="3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; Hosting</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Vercel-15141b?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Railway-15141b?style=for-the-badge&logo=railway&logoColor=A277FF" alt="Railway" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Deno_Deploy-15141b?style=for-the-badge&logo=deno&logoColor=61FFCA" alt="Deno Deploy" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Hostinger-15141b?style=for-the-badge&logo=hostinger&logoColor=A277FF" alt="Hostinger" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/PythonAnywhere-15141b?style=for-the-badge&logo=python&logoColor=61FFCA" alt="PythonAnywhere" hspace="3" vspace="3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-15141b?style=for-the-badge&logo=git&logoColor=F05033" alt="Git" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/GitHub-15141b?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/VS_Code-15141b?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" hspace="3" vspace="3" />
+    </td>
+  </tr>
+</table>
+
+---
 
 ## `011` // Telemetry
 
@@ -101,3 +131,6 @@ class TechStack:
   </a>
 </p>
 
+---
+
+<p align="center"><code>// end of profile · 2027</code></p>
