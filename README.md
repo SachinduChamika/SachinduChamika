@@ -39,7 +39,7 @@ class SachinduChamika:
 - **Deploying:** `masterofict.lk`
 - **Building:** Unipath & Instagram Toolbox
 - **Upgrading:** Aronium POS
-- **Planning & Design:** PrincessNara online store
+- **Planning & Design:** Princess Nara online clothing store
 - **Next Up:** GSoC 2027 & 4 upcoming web builds
 
 ---
