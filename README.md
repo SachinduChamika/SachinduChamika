@@ -72,38 +72,44 @@ class TechStack:
 
 ## `011` // Telemetry
 
-```python
-class Telemetry:
-    def __init__(self):
-        self.username = "SachinduChamika"
-        self.palette = {
-            "bg": "#15141b",
-            "accent": "#A277FF",
-            "highlight": "#61FFCA",
-            "text": "#edecee",
-        }
-        self.streak_url = "https://github-readme-streak-stats.herokuapp.com/?user=SachinduChamika"
-        self.activity_graph_url = "https://github-readme-activity-graph.vercel.app/graph?username=SachinduChamika"
-```
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SachinduChamika&hide_border=true&background=15141b&stroke=2d2b3b&ring=A277FF&fire=61FFCA&currStreakLabel=61FFCA&sideLabels=A277FF&currStreakNum=edecee&sideNums=edecee&dates=8b86a3" width="60%" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SachinduChamika&bg_color=15141b&color=edecee&line=A277FF&point=61FFCA&area=true&area_color=A277FF&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+---
 
 ## `100` // Contributions Grid
 
-```python
-class ContributionGrid:
-    def __init__(self):
-        self.workflow = ".github/workflows/snake.yml"
-        self.output_branch = "output"
-        self.light_svg = "https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake.svg"
-        self.dark_svg = "https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake-dark.svg"
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution grid snake animation" src="https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
+---
 
 ## `101` // Contact
 
-```python
-class ContactLinks:
-    def __init__(self):
-        self.linkedin = "https://www.linkedin.com/in/sachindu-chamika-8682a8256/"
-        self.telegram = "https://t.me/SachinduChamika"
-        self.instagram = "https://www.instagram.com/t.sachindu.chamika/"
-        self.repositories = "https://github.com/SachinduChamika?tab=repositories"
-```
+<p align="center">
+  <a href="https://www.linkedin.com/in/sachindu-chamika-8682a8256/">
+    <img src="https://img.shields.io/badge/LinkedIn-15141b?style=for-the-badge&logo=linkedin&logoColor=A277FF" alt="LinkedIn" hspace="4" vspace="4" />
+  </a>
+  <a href="https://t.me/SachinduChamika">
+    <img src="https://img.shields.io/badge/Telegram-15141b?style=for-the-badge&logo=telegram&logoColor=61FFCA" alt="Telegram" hspace="4" vspace="4" />
+  </a>
+  <a href="https://www.instagram.com/t.sachindu.chamika/">
+    <img src="https://img.shields.io/badge/Instagram-15141b?style=for-the-badge&logo=instagram&logoColor=A277FF" alt="Instagram" hspace="4" vspace="4" />
+  </a>
+  <a href="https://github.com/SachinduChamika?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-A277FF?style=for-the-badge&logo=github&logoColor=15141b" alt="Repositories" hspace="4" vspace="4" />
+  </a>
+</p>
+
