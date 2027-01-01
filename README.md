@@ -1,14 +1,16 @@
 <div align="center">
 
-  <h1>Sachindu Chamika</h1>
-  <p><code>&gt;_ software engineer · full-stack builder · tech enthusiast</code></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:15141b,50:2d2b3b,100:A277FF&height=140&section=header&text=Sachindu%20Chamika&fontSize=42&fontColor=edecee&fontAlignY=38&desc=software%20engineer%20%C2%B7%20full-stack%20builder%20%C2%B7%20tech%20enthusiast&descSize=16&descColor=61FFCA&descAlignY=60" width="100%" alt="Header Banner" />
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=A277FF&center=true&vCenter=true&width=760&lines=Next.js+%26+React+Web+Apps;Backend+APIs+%26+Python+Automation;IT+%26+Management+%40+University+of+Moratuwa;Shipping+in+2027" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=A277FF&center=true&vCenter=true&width=760&height=36&lines=Next.js+%26+React+Web+Apps;Backend+APIs+%26+Python+Automation;IT+%26+Management+%40+University+of+Moratuwa;Shipping+in+2027" alt="Typing SVG" />
   </p>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=SachinduChamika&style=for-the-badge&color=61FFCA&labelColor=15141b&label=VIEWS" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=SachinduChamika&style=for-the-badge&color=61FFCA&labelColor=15141b&label=VIEWS" alt="Profile Views" hspace="3" />
+    <img src="https://img.shields.io/github/followers/SachinduChamika?style=for-the-badge&color=A277FF&labelColor=15141b&label=FOLLOWERS" alt="Followers" hspace="3" />
+    <img src="https://img.shields.io/badge/UOM-IT%20%26%20Management-61FFCA?style=for-the-badge&labelColor=15141b" alt="University of Moratuwa" hspace="3" />
+    <img src="https://img.shields.io/badge/Location-Sri%20Lanka-A277FF?style=for-the-badge&labelColor=15141b" alt="Location" hspace="3" />
   </p>
 
 </div>
