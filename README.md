@@ -33,13 +33,14 @@ class SachinduChamika:
         return "Turning caffeine into commits and fixing bugs I created."
 ```
 
-## `001` // Focus & Current Build
+## `001` // Currently Working On
 
-- **Frontend:** Next.js, React, Tailwind CSS
-- **Backend & Data:** Node.js, PHP, WordPress internals, MariaDB / SQL
-- **Automation:** Dependency-free Python scripts, browser DevTools JSON/XLSX exporters
-- **Deployments & Ops:** Vercel, Railway, Deno Deploy, Hostinger, PythonAnywhere, custom `.lk` DNS, Wordfence hardening, enrollment/access tables
-- **Exploring:** GSoC 2027 tracks, scalable API design, systems architecture
+- **Deploying:** `masterofict.lk`
+- **Building:** Unipath & Instagram Toolbox
+- **Upgrading:** Aronium POS
+- **Planning & Design:** PrincessNara online store
+- **Next Up:** GSoC 2027 & 4 upcoming web builds
+
 
 ---
 
