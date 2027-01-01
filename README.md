@@ -3,8 +3,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=140&section=header&text=Sachindu%20Chamika&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=software%20engineer%20%C2%B7%20full-stack%20builder%20%C2%B7%20tech%20enthusiast&descSize=16&descColor=38bdf8&descAlignY=60" width="100%" alt="Header Banner" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=38bdf8&background=0f172a&center=true&vCenter=true&width=640&height=42&lines=%3E_+IT+%26+Management+%40+University+of+Moratuwa;%3E_+Building+software+since+2022;%3E_+Web+platforms%2C+automation+%26+systems;%3E_+Designing%2C+scripting+%26+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=38bdf8&background=0f172a&center=true&vCenter=true&width=640&height=42&lines=%3E_+IT+%26+Management+%40+University+of+Moratuwa;%3E_+Turning+caffeine+into+code+since+2022;%3E_+Automating+things+I+shouldn't+do+twice;%3E_+Works+on+my+machine+(usually)" alt="Typing SVG" />
 </p>
+
 
 
 
