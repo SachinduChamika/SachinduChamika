@@ -84,19 +84,7 @@ class TechStack:
 
 ---
 
-## `100` // Contributions Grid
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution grid snake animation" src="https://raw.githubusercontent.com/SachinduChamika/SachinduChamika/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</div>
-
----
-
-## `101` // Contact
+## `100` // Contact
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sachindu-chamika-8682a8256/">
