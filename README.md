@@ -51,11 +51,15 @@ class SachinduChamika:
     <td><b>Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/JavaScript-15141b?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/TypeScript-15141b?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/PHP-15141b?style=for-the-badge&logo=php&logoColor=A277FF" alt="PHP" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/Python-15141b?style=for-the-badge&logo=python&logoColor=61FFCA" alt="Python" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Java-15141b?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/C-15141b?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/SQL-15141b?style=for-the-badge&logo=mariadb&logoColor=61FFCA" alt="SQL" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/HTML5-15141b?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/CSS3-15141b?style=for-the-badge&logo=css3&logoColor=61DAFB" alt="CSS3" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Brainfuck-15141b?style=for-the-badge&logo=gnubash&logoColor=A277FF" alt="Brainfuck" hspace="3" vspace="3" />
     </td>
   </tr>
   <tr>
@@ -80,6 +84,8 @@ class SachinduChamika:
     <td><b>Databases</b></td>
     <td>
       <img src="https://img.shields.io/badge/MariaDB-15141b?style=for-the-badge&logo=mariadb&logoColor=61FFCA" alt="MariaDB" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/PostgreSQL-15141b?style=for-the-badge&logo=postgresql&logoColor=A277FF" alt="PostgreSQL" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Firebase-15141b?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" hspace="3" vspace="3" />
     </td>
   </tr>
   <tr>
@@ -87,6 +93,7 @@ class SachinduChamika:
     <td>
       <img src="https://img.shields.io/badge/Vercel-15141b?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/Railway-15141b?style=for-the-badge&logo=railway&logoColor=A277FF" alt="Railway" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Cloudflare-15141b?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/Deno_Deploy-15141b?style=for-the-badge&logo=deno&logoColor=61FFCA" alt="Deno Deploy" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/Hostinger-15141b?style=for-the-badge&logo=hostinger&logoColor=A277FF" alt="Hostinger" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/PythonAnywhere-15141b?style=for-the-badge&logo=python&logoColor=61FFCA" alt="PythonAnywhere" hspace="3" vspace="3" />
@@ -97,9 +104,17 @@ class SachinduChamika:
     <td>
       <img src="https://img.shields.io/badge/Git-15141b?style=for-the-badge&logo=git&logoColor=F05033" alt="Git" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/GitHub-15141b?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Linux-15141b?style=for-the-badge&logo=linux&logoColor=61FFCA" alt="Linux" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Terminal-15141b?style=for-the-badge&logo=gnubash&logoColor=61FFCA" alt="Terminal" hspace="3" vspace="3" />
       <img src="https://img.shields.io/badge/VS_Code-15141b?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Chrome_DevTools-15141b?style=for-the-badge&logo=googlechrome&logoColor=61FFCA" alt="Chrome DevTools" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/Figma-15141b?style=for-the-badge&logo=figma&logoColor=A277FF" alt="Figma" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/npm-15141b?style=for-the-badge&logo=npm&logoColor=CB3837" alt="npm" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/cURL-15141b?style=for-the-badge&logo=curl&logoColor=A277FF" alt="cURL" hspace="3" vspace="3" />
+      <img src="https://img.shields.io/badge/phpMyAdmin-15141b?style=for-the-badge&logo=phpmyadmin&logoColor=F89D10" alt="phpMyAdmin" hspace="3" vspace="3" />
     </td>
   </tr>
+
 </table>
 
 ---
