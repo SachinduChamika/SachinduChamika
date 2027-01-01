@@ -2,9 +2,10 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:15141b,50:2d2b3b,100:A277FF&height=140&section=header&text=Sachindu%20Chamika&fontSize=42&fontColor=edecee&fontAlignY=38&desc=software%20engineer%20%C2%B7%20full-stack%20builder%20%C2%B7%20tech%20enthusiast&descSize=16&descColor=61FFCA&descAlignY=60" width="100%" alt="Header Banner" />
 
-  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=A277FF&center=true&vCenter=true&width=760&height=36&lines=Next.js+%26+React+Web+Apps;Backend+APIs+%26+Python+Automation;IT+%26+Management+%40+University+of+Moratuwa;Shipping+in+2027" alt="Typing SVG" />
-  </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=61FFCA&background=15141b&center=true&vCenter=true&width=640&height=42&lines=%3E_+Next.js+%26+React+Web+Apps;%3E_+Backend+APIs+%26+Python+Automation;%3E_+IT+%26+Management+%40+University+of+Moratuwa;%3E_+Shipping+in+2027" alt="Typing SVG" />
+</p>
+
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=SachinduChamika&style=for-the-badge&color=61FFCA&labelColor=15141b&label=VIEWS" alt="Profile Views" hspace="3" />
@@ -22,14 +23,14 @@
 ```python
 class SachinduChamika:
     def __init__(self):
-        self.role = "Software Engineer & Full-Stack Builder"
-        self.mindset = "Curious tech enthusiast who likes taking things apart to see how they scale"
+        self.role = "Full-Stack Developer · IT & Management Undergrad"
+        self.quote = "What we know is a drop, what we don't know is an ocean."
         self.education = "BSc (Hons) in Information Technology & Management (B26) · University of Moratuwa"
         self.location = "Panadura, Sri Lanka (UTC+5:30)"
-        self.evolution = "2023 (Web Basics) -> 2027 (Full-Stack, Automation & Systems)"
+        self.evolution = "2022: First HTML page -> 2027: Full-stack apps, automation & live platforms"
 
     def status(self):
-        return "Building live platforms, tinkering with systems & aiming for GSoC 2027"
+        return "Turning caffeine into commits and fixing bugs I created."
 ```
 
 ## `001` // Focus & Current Build
@@ -135,4 +136,10 @@ class SachinduChamika:
 
 ---
 
-<p align="center"><code>// end of profile · 2027</code></p>
+<div align="center">
+
+  <p><code>&gt;_ process exited cleanly · built with intent · 2027</code></p>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A277FF,50:2d2b3b,100:15141b&height=90&section=footer&text=Sachindu%20Chamika%20%C2%B7%202027&fontSize=16&fontColor=61FFCA&fontAlignY=68" width="100%" alt="Footer Banner" />
+
+</div>
