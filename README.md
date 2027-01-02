@@ -40,7 +40,7 @@ class SachinduChamika:
 - **Deploying:** Master of ICT - LMS (`masterofict.lk`)
 - **Building:** Unipath (`moict-degrees.vercel.app`) & Instagram Toolbox
 - **Upgrading:** Aronium POS
-- **Designing:** Princess Nara online clothing store
+- **Designing:** Princess Nara storefront, Video Codec Lab
 - **Next Up:** GSoC 2027, 4 upcoming web builds & a startup dev role
 
 ---
